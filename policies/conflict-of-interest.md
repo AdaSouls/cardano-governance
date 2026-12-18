@@ -13,6 +13,17 @@ AdaSouls builds identity, spending limits and reputation for AI agents, builds A
  
 - changes stake pool economics for every operator, such as `minPoolCost`. We run SOULS and say so in the rationale.
 - sets the budget for Catalyst as a whole while AdaSouls has proposals in it. We list those proposals in the rationale.
+- funds a general-purpose tool or infrastructure that includes a component overlapping with AdaSouls products (for example, an SDK with an AI-agent payments module), when the funds do not pay for that component. We name the overlap in the rationale.
+
+## Overlap that is not direct competition
+
+When an action funds a project that only partly overlaps with what AdaSouls builds, the test is what the money pays for:
+
+- if the funded scope pays for the overlapping component itself, we treat it as funding a direct competitor and vote Abstain;
+- if AdaSouls depends commercially on the funded project (uses it in a product, has an agreement with it), we vote Abstain;
+- otherwise we vote and disclose, as above.
+
+The rationale says which case applied and why. When the proposal does not make clear whether the overlapping component is in scope, we ask the proposer, and say so in the rationale.
   
 ## We publish
  
